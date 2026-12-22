@@ -16,6 +16,7 @@ import net.minecraft.client.gui.screens.multiplayer.JoinMultiplayerScreen;
 import net.minecraft.client.multiplayer.ServerData;
 import net.minecraft.client.multiplayer.resolver.ServerAddress;
 import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.network.QueryProperties;
 import net.minecraft.network.chat.Component;
 
 import java.io.File;
@@ -167,7 +168,7 @@ public final class Ops {
 			reply.error("join needs host");
 			return;
 		}
-		ServerAddress address = new ServerAddress(host, port);
+		ServerAddress address = new ServerAddress(host, port, QueryProperties.EMPTY);
 		ServerData data = new ServerData("SpawnLoft", host + ":" + port, ServerData.Type.OTHER);
 		joinedFlag = false;
 		pendingJoin = reply;
