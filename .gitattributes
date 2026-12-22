@@ -1,2 +1,4 @@
 harness-index.json -text
 harness-index.json.sig -text
+*.bat text eol=crlf
+gradlew text eol=lf
