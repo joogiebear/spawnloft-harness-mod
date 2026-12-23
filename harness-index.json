@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "serial": 2,
-  "generated": "2026-10-29T02:13:22Z",
+  "serial": 3,
+  "generated": "2026-12-23T18:04:58Z",
   "rows": [
     {
       "minecraft": [
@@ -20,6 +20,15 @@
       "tag": "v0.2.0-mc26.3",
       "file": "spawnloft-harness-0.2.0+26.3.jar",
       "sha256": "ebabd44b02643646ce269ffb7722047f1c68f67bd11e51f2bfcc5c175b9bbc8b"
+    },
+    {
+      "minecraft": [
+        "26.4.1"
+      ],
+      "version": "0.3.0",
+      "tag": "v0.3.0-mc26.4.1",
+      "file": "spawnloft-harness-0.3.0+26.4.1.jar",
+      "sha256": "1151e74275a30f9fb8a717fc27631ba7e7eff775de553302ca0264c9b7390549"
     }
   ]
 }
